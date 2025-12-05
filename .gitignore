@@ -1,0 +1,27 @@
+# --- System & IDE Files ---
+__pycache__/
+*.py[cod]
+*$py.class
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Virtual Environments ---
+venv/
+env/
+.env
+
+# --- Heavy Data (DO NOT UPLOAD) ---
+# Ignore the entire dataset folder
+dataset/
+
+# Ignore the trained model file (It's too large for standard GitHub)
+# You will manually place the file you downloaded from Colab here locally
+*.h5
+*.keras
+*.tflite
+model/food_model.h5
+
+# --- Jupyter Notebook Checkpoints ---
+.ipynb_checkpoints/
